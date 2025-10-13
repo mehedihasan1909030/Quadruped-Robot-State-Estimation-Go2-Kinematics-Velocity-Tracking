@@ -291,7 +291,7 @@ If you use this code in your research, please cite:
 **Author:** Mehedi Hasan  
 **Email:** mehedihasanobhi8@gmail.com 
 **LinkedIn:** [linkedin.com/in/yourprofile](https://www.linkedin.com/in/mehedi-hasan-53861b197)  
-**GitHub:** [@yourusername](https://github.com/mehedihasan1909030)
+**GitHub:** [@mehedihasan1909030](https://github.com/mehedihasan1909030)
 
 ---
 

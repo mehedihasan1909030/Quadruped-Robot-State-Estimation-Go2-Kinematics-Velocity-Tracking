@@ -54,7 +54,7 @@ Simultaneously optimize position and orientation using least-squares over all fo
 
 ### Task 2: Velocity Estimation (Stance Foot Method)
 
-**Principle:** Stance feet have zero velocity relative to ground
+**Principle:** Stance feet have zero velocity relative to the ground
 ```
 v_body = -ω × r - J·q̇
 ```
@@ -63,6 +63,8 @@ Where:
 - `r` = foot position in body frame
 - `J` = foot Jacobian (computed numerically)
 - `q̇` = joint velocities (from encoders)
+### Demo of Dance
+By running the robot_dance_demo.py, you can see different types of movement of the robot.
 
 **Key Innovation:** Multi-foot averaging for robustness during gait transitions.
 
